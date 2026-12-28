@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "pixel2stitch — Create embroidery patterns from photos",
-        "description": "Turn your photos into detailed cross-stitch or bead patterns. 8 brand palettes, editor, PDF export, iCloud sync."
+        "description": "Turn your photos into detailed cross-stitch or bead patterns. 8 brand palettes, editor, XSD reader, PDF export, iCloud sync."
     },
     "appName": "pixel2stitch",
     "appSubtitle": "Embroidery from photos + pattern library",
@@ -9,16 +9,16 @@
     "ratingStars": "★★★★☆",
     "ratingValue": "4.7",
     "ageRating": "4+",
-    "appDescription": "Turn your photos into something you can stitch. pixel2stitch is the easiest way to turn your favorite photos into detailed cross-stitch or bead embroidery patterns. Plus, explore a growing library of ready-made patterns.",
+    "appDescription": "Turn your photos into something you can stitch. pixel2stitch is the easiest way to turn your favorite photos into detailed cross-stitch or bead embroidery patterns. Plus, explore a growing library of ready-made patterns or use XSD reader.",
     "appInfo": {
         "devicesLabel": "Devices",
         "devicesValue": "iPhone / iPad",
         "versionLabel": "Version",
-        "versionValue": "2.9",
+        "versionValue": "2.10",
         "requiresLabel": "Requires",
         "requiresValue": "iOS 17+",
         "updatedLabel": "Updated",
-        "updatedValue": "Dec 4, 2026"
+        "updatedValue": "Dec 27, 2026"
     },
     "footerEmail": "pixel2stitchapp@gmail.com",
     "footerAuthor": "pixel2stitch",
